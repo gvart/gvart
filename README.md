@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://pixelarrow.app"><img src="assets/v2/pixelarrow.svg" width="49%" alt="Pixelarrow"/></a>
-  <a href="https://github.com/gvart/parleyroom"><img src="assets/v2/parleyroom.svg" width="49%" alt="Parleyroom"/></a>
+  <a href="https://github.com/gvart/Hearth"><img src="assets/v2/hearth.svg" width="49%" alt="Hearth"/></a>
 </p>
 <p align="center">
   <a href="https://enact-framework.github.io/enact/"><img src="assets/v2/enact.svg" width="49%" alt="Enact"/></a>
