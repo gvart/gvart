@@ -1,0 +1,21 @@
+README.md
+  s_18b57982fdff93::t_43c69b6343e33c 14
+assets/v2/hearth.svg
+  s_18b57982fdff93::t_ac4193d53daca2 4,7,9-10,12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0165d76914ecdaa6960eef16ee79ffe70409ccb9",
+  "prompts": {},
+  "sessions": {
+    "s_18b57982fdff93": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e1ab462-0691-4e8e-96cc-a5aaadd71285",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Vladlen Gladis <vladlen.gladis@deliveryhero.com>"
+    }
+  }
+}
